@@ -2,3 +2,4 @@ ID: 101 | Name: Alice Johnson | Role: Developer
 ID: 102 | Name: Bob Smith     | Role: Designer
 ID: 103 | Name: Carol White   | Role: Manager
 ID: 104 | Name: David Lee | Role: QA Engineer
+ID: 105 | Name: Eva Green | Role: HR
